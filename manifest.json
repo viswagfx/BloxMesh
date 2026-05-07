@@ -1,0 +1,43 @@
+{
+  "manifest_version": 3,
+  "name": "BloxMesh - Roblox Avatar Exporter",
+  "version": "1.0.1",
+  "description": "Download any player's 3D avatar files & thumbnails directly from their profile page.",
+  "permissions": [],
+  "host_permissions": [
+    "https://*.roblox.com/*",
+    "https://*.rbxcdn.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.roblox.com/users/*/profile*"
+      ],
+      "js": [
+        "jszip.min.js",
+        "content.js"
+      ],
+      "css": [
+        "content.css"
+      ]
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

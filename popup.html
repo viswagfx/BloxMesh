@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roblox Avatar Downloader</title>
+    <link href='https://fonts.googleapis.com/css?family=Quicksand:400,700' rel='stylesheet' type='text/css'>
+    <style>
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background-color: #1a1a1a;
+            color: #ffffff;
+            margin: 0;
+            padding: 0;
+            width: 320px;
+            display: flex;
+            flex-direction: column;
+            box-sizing: border-box;
+            overflow: hidden;
+        }
+
+        .container {
+            text-align: center;
+            background-color: #1a1a1a;
+            padding: 24px 20px;
+            border-radius: 0; /* Fully borderless */
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            height: 100%;
+        }
+
+        h1 {
+            color: #ff3b3b;
+            font-size: 20px;
+            margin: 0;
+            font-weight: 700;
+        }
+
+        p {
+            font-size: 14px;
+            opacity: 0.8;
+            line-height: 1.5;
+            margin: 0;
+        }
+
+        .status-badge {
+            display: inline-block;
+            align-self: center;
+            background: rgba(0, 255, 127, 0.1);
+            color: #00ff7f;
+            padding: 4px 12px;
+            border-radius: 99px;
+            font-size: 11px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+            border: none; /* No border */
+            outline: none;
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            margin: 12px 0;
+        }
+
+        .credits {
+            font-size: 15px;
+            margin-top: 5px;
+        }
+
+        .credits a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 700;
+            outline: none;
+        }
+
+        .name {
+            color: #ff3b3b;
+            text-decoration: underline;
+            transition: color 0.3s;
+        }
+
+        .name:hover {
+            color: #ffd700;
+        }
+
+        .kofi-button {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #d43f3f;
+            padding: 12px 20px;
+            border-radius: 10px;
+            color: #fff !important;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 14px;
+            transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 4px 15px rgba(212, 63, 63, 0.25);
+            margin-top: 8px;
+            outline: none;
+        }
+
+        .kofi-button:hover {
+            transform: scale(1.04);
+            filter: brightness(1.1);
+        }
+
+        .kofiimg {
+            height: 18px;
+            margin-right: 10px;
+            animation: kofi-wiggle 3s infinite;
+        }
+
+        @keyframes kofi-wiggle {
+            0%, 60%, 100% { transform: rotate(0) scale(1); }
+            75% { transform: rotate(0) scale(1.15); }
+            84% { transform: rotate(-10deg) scale(1.1); }
+            88% { transform: rotate(10deg) scale(1.1); }
+            92% { transform: rotate(-10deg) scale(1.1); }
+            96% { transform: rotate(10deg) scale(1.1); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="status-badge" id="statusBadge">Checking...</div>
+        <h1>BloxMesh</h1>
+        <p>Go to any player's profile and click the <b>Download Avatar Files</b> button near their name.</p>
+        
+        <hr>
+
+        <div class="credits">
+            Made by <a href="https://x.com/vis3d_" target="_blank"><span class="name">Viswa</span></a>
+        </div>
+
+        <a class="kofi-button" href="https://ko-fi.com/viswa" target="_blank">
+            <img src="https://storage.ko-fi.com/cdn/cup-border.png" alt="Ko-fi" class="kofiimg">
+            Support me on Ko-fi
+        </a>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>
